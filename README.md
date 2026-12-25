@@ -1,4 +1,20 @@
-# GitHub Repository Bootstrap
+# FieldVisitQualityMesh
+
+FieldVisitQualityMesh is a provisional product concept for field-sales execution quality. It explores territory and visit planning, customer coverage, visit evidence, order and discount integrity, and evidence-based account follow-up across existing sales systems. The product name remains unresolved and is not legally cleared.
+
+## Product documentation
+
+- [Product overview](docs/product-overview.md)
+- [Product scope](docs/product-scope.md)
+- [Competitive landscape](docs/competitive-landscape.md)
+- [Naming and brand](docs/naming-and-brand.md)
+- [Discovery and validation](docs/discovery-and-validation.md)
+- [Product documentation index](docs/README.md)
+
+Location and time signals are corroborative context, not proof of a meaningful visit or employee misconduct. The concept does not make automated employment decisions, approve discounts, or modify orders. No architecture, technology, storage, CRM/ERP integration, deployment, distribution, or release decision is made.
+
+## Repository template and engineering foundation
+
 
 [GitHub Repository Bootstrap — repository template for AI agent pending-work recovery](https://mojtaba-arvin.github.io/github-repository-bootstrap/)
 
